@@ -41,7 +41,7 @@
 
 > **Requires Java 21 or later** — [Download Java](https://adoptium.net/)
 
-1. Go to the [**Releases**](../../releases) page
+1. Go to the [**Releases**](https://github.com/dev-kvt/pacman/releases) page
 2. Download `PacMan.jar`
 3. Run it:
    ```bash
@@ -60,8 +60,8 @@
 ### Steps
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/PacMan.git
-cd PacMan
+git clone https://github.com/dev-kvt/pacman.git
+cd pacman
 
 # Compile and package
 make jar
@@ -109,4 +109,4 @@ MIT — free to use, fork, and build upon.
 
 ---
 
-<p align="center">Made with ☕ and Java by <a href="https://github.com/<your-username>">Divyansh</a></p>
+<p align="center">Made with ☕ and Java by <a href="https://github.com/dev-kvt">Divyansh</a></p>
